@@ -1,0 +1,61 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.13.5, pytest-9.0.2, pluggy-1.6.0 -- /Users/alibakhtiyari/IdeaProjects/johnverter_plugin/mcp-server/venv/bin/python3.13
+cachedir: .pytest_cache
+rootdir: /Users/alibakhtiyari/IdeaProjects/johnverter_plugin/mcp-server
+configfile: pyproject.toml
+plugins: anyio-4.12.0, cov-7.0.0
+collecting ... collected 34 items
+
+tests/test_service_generator.py::TestGenerateServiceClass::test_full_class_with_request_dto PASSED [  2%]
+tests/test_service_generator.py::TestGenerateServiceClass::test_full_class_without_request_dto PASSED [  5%]
+tests/test_service_generator.py::TestGenerateServiceClass::test_method_only_mode PASSED [  8%]
+tests/test_service_generator.py::TestGenerateServiceImplClass::test_full_class_basic PASSED [ 11%]
+tests/test_service_generator.py::TestGenerateServiceImplClass::test_named_dio_injection PASSED [ 14%]
+tests/test_service_generator.py::TestGenerateServiceImplClass::test_without_request_dto PASSED [ 17%]
+tests/test_service_generator.py::TestGenerateServiceImplClass::test_method_only_mode PASSED [ 20%]
+tests/test_service_generator.py::TestGenerateServiceImplClass::test_different_http_methods PASSED [ 23%]
+tests/test_service_generator.py::TestGenerateRemoteDataSourceClass::test_full_class_with_single_response PASSED [ 26%]
+tests/test_service_generator.py::TestGenerateRemoteDataSourceClass::test_list_response_type PASSED [ 29%]
+tests/test_service_generator.py::TestGenerateRemoteDataSourceClass::test_list_with_pages_response PASSED [ 32%]
+tests/test_service_generator.py::TestGenerateRemoteDataSourceClass::test_empty_request_type PASSED [ 35%]
+tests/test_service_generator.py::TestGenerateRemoteDataSourceClass::test_without_entity_wrapper PASSED [ 38%]
+tests/test_service_generator.py::TestGenerateRemoteDataSourceClass::test_method_only_mode PASSED [ 41%]
+tests/test_service_generator.py::TestGenerateRemoteDataSourceImplClass::test_full_class_single_request PASSED [ 44%]
+tests/test_service_generator.py::TestGenerateRemoteDataSourceImplClass::test_list_request_type PASSED [ 47%]
+tests/test_service_generator.py::TestGenerateRemoteDataSourceImplClass::test_list_with_pages_request_type PASSED [ 50%]
+tests/test_service_generator.py::TestGenerateRemoteDataSourceImplClass::test_empty_request_type PASSED [ 52%]
+tests/test_service_generator.py::TestGenerateRemoteDataSourceImplClass::test_method_only_mode PASSED [ 55%]
+tests/test_service_generator.py::TestGenerateRepositoryClass::test_full_class_with_params PASSED [ 58%]
+tests/test_service_generator.py::TestGenerateRepositoryClass::test_without_params PASSED [ 61%]
+tests/test_service_generator.py::TestGenerateRepositoryClass::test_list_response PASSED [ 64%]
+tests/test_service_generator.py::TestGenerateRepositoryClass::test_empty_response PASSED [ 67%]
+tests/test_service_generator.py::TestGenerateRepositoryClass::test_method_only_mode PASSED [ 70%]
+tests/test_service_generator.py::TestGenerateRepositoryImplClass::test_full_class_with_params PASSED [ 73%]
+tests/test_service_generator.py::TestGenerateRepositoryImplClass::test_without_params PASSED [ 76%]
+tests/test_service_generator.py::TestGenerateRepositoryImplClass::test_with_query_params_only PASSED [ 79%]
+tests/test_service_generator.py::TestGenerateRepositoryImplClass::test_method_only_mode PASSED [ 82%]
+tests/test_service_generator.py::TestGenerateUseCaseClass::test_use_case_with_params_and_response PASSED [ 85%]
+tests/test_service_generator.py::TestGenerateUseCaseClass::test_use_case_no_params_with_response PASSED [ 88%]
+tests/test_service_generator.py::TestGenerateUseCaseClass::test_use_case_with_params_no_response PASSED [ 91%]
+tests/test_service_generator.py::TestGenerateUseCaseClass::test_use_case_with_path_variable PASSED [ 94%]
+tests/test_service_generator.py::TestGenerateUseCaseClass::test_use_case_with_query_params PASSED [ 97%]
+tests/test_service_generator.py::TestGenerateUseCaseClass::test_use_case_list_response PASSED [100%]
+
+================================ tests coverage ================================
+_______________ coverage: platform darwin, python 3.13.5-final-0 _______________
+
+Name                                   Stmts   Miss  Cover   Missing
+--------------------------------------------------------------------
+src/__init__.py                            1      0   100%
+src/generators/__init__.py                 0      0   100%
+src/generators/request_generator.py      211    211     0%   10-461
+src/generators/response_generator.py     187    187     0%   10-446
+src/generators/service_generator.py      187     12    94%   200, 285, 290, 402, 407, 480, 485, 490, 578, 585, 597, 626
+src/tools/__init__.py                      0      0   100%
+src/utils/__init__.py                      0      0   100%
+src/utils/request_type.py                 19     10    47%   44-52, 67
+src/utils/string_utils.py                 60     29    52%   36, 40, 43, 51, 53, 84, 88, 91, 99, 101, 137, 141, 144, 152-175
+src/utils/type_utils.py                   19     19     0%   8-99
+--------------------------------------------------------------------
+TOTAL                                    684    468    32%
+============================== 34 passed in 0.09s ==============================

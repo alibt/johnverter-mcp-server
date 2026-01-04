@@ -1,0 +1,49 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.13.5, pytest-9.0.2, pluggy-1.6.0 -- /Users/alibakhtiyari/IdeaProjects/johnverter_plugin/mcp-server/venv/bin/python3.13
+cachedir: .pytest_cache
+rootdir: /Users/alibakhtiyari/IdeaProjects/johnverter_plugin/mcp-server
+configfile: pyproject.toml
+plugins: anyio-4.12.0, cov-7.0.0
+collecting ... collected 25 items
+
+tests/test_response_generator.py::TestGenerateDtoClass::test_simple_json_generates_dto PASSED [  4%]
+tests/test_response_generator.py::TestGenerateDtoClass::test_dto_with_to_json PASSED [  8%]
+tests/test_response_generator.py::TestGenerateDtoClass::test_nested_object_generates_nested_class PASSED [ 12%]
+tests/test_response_generator.py::TestGenerateDtoClass::test_array_field_generates_list_type PASSED [ 16%]
+tests/test_response_generator.py::TestGenerateDtoClass::test_array_of_objects_generates_nested_class PASSED [ 20%]
+tests/test_response_generator.py::TestGenerateDtoClass::test_empty_list_handles_gracefully PASSED [ 24%]
+tests/test_response_generator.py::TestGenerateDtoClass::test_primitive_json_generates_wrapper PASSED [ 28%]
+tests/test_response_generator.py::TestGenerateDtoClass::test_configuration_flag_consider_final_false PASSED [ 32%]
+tests/test_response_generator.py::TestGenerateDtoClass::test_configuration_flag_consider_nullable_false PASSED [ 36%]
+tests/test_response_generator.py::TestGenerateDtoClass::test_configuration_flag_res_prefix_false PASSED [ 40%]
+tests/test_response_generator.py::TestGenerateDtoClass::test_special_characters_in_keys_escaped PASSED [ 44%]
+tests/test_response_generator.py::TestGenerateDtoClass::test_complex_nested_structure PASSED [ 48%]
+tests/test_response_generator.py::TestGenerateEntityClass::test_simple_json_generates_entity PASSED [ 52%]
+tests/test_response_generator.py::TestGenerateEntityClass::test_entity_never_has_json_methods PASSED [ 56%]
+tests/test_response_generator.py::TestGenerateEntityClass::test_nested_entity_generates_nested_classes PASSED [ 60%]
+tests/test_response_generator.py::TestGenerateEntityClass::test_entity_with_array_field PASSED [ 64%]
+tests/test_response_generator.py::TestGenerateEntityClass::test_primitive_entity PASSED [ 68%]
+tests/test_response_generator.py::TestGenerateMapperExtensions::test_simple_mapper_generation PASSED [ 72%]
+tests/test_response_generator.py::TestGenerateMapperExtensions::test_nested_object_mapper PASSED [ 76%]
+tests/test_response_generator.py::TestGenerateMapperExtensions::test_list_field_mapper PASSED [ 80%]
+tests/test_response_generator.py::TestGenerateMapperExtensions::test_empty_list_mapper PASSED [ 84%]
+tests/test_response_generator.py::TestGenerateMapperExtensions::test_primitive_mapper PASSED [ 88%]
+tests/test_response_generator.py::TestGenerateMapperExtensions::test_complex_nested_mapper PASSED [ 92%]
+tests/test_response_generator.py::TestIntegration::test_complete_generation_pipeline PASSED [ 96%]
+tests/test_response_generator.py::TestIntegration::test_consistency_across_generators PASSED [100%]
+
+================================ tests coverage ================================
+_______________ coverage: platform darwin, python 3.13.5-final-0 _______________
+
+Name                                   Stmts   Miss  Cover   Missing
+--------------------------------------------------------------------
+src/__init__.py                            1      0   100%
+src/generators/__init__.py                 0      0   100%
+src/generators/response_generator.py     187      4    98%   60, 236, 272, 355
+src/tools/__init__.py                      0      0   100%
+src/utils/__init__.py                      0      0   100%
+src/utils/string_utils.py                 60     28    53%   36, 40, 43, 51, 53, 83-105, 137, 141, 144, 154, 159, 161, 167, 173
+src/utils/type_utils.py                   19      7    63%   49-57
+--------------------------------------------------------------------
+TOTAL                                    267     39    85%
+============================== 25 passed in 0.12s ==============================

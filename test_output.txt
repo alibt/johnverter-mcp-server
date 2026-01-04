@@ -1,0 +1,86 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.13.5, pytest-9.0.2, pluggy-1.6.0 -- /Users/alibakhtiyari/IdeaProjects/johnverter_plugin/mcp-server/venv/bin/python3.13
+cachedir: .pytest_cache
+rootdir: /Users/alibakhtiyari/IdeaProjects/johnverter_plugin/mcp-server
+configfile: pyproject.toml
+plugins: anyio-4.12.0, cov-7.0.0
+collecting ... collected 63 items
+
+tests/test_string_utils.py::TestCapitalizeFirstLetter::test_simple_lowercase_to_pascal_case PASSED [  1%]
+tests/test_string_utils.py::TestCapitalizeFirstLetter::test_snake_case_to_pascal_case PASSED [  3%]
+tests/test_string_utils.py::TestCapitalizeFirstLetter::test_kebab_case_to_pascal_case PASSED [  4%]
+tests/test_string_utils.py::TestCapitalizeFirstLetter::test_leading_underscore_removal PASSED [  6%]
+tests/test_string_utils.py::TestCapitalizeFirstLetter::test_multiple_underscores PASSED [  7%]
+tests/test_string_utils.py::TestCapitalizeFirstLetter::test_mixed_delimiters PASSED [  9%]
+tests/test_string_utils.py::TestCapitalizeFirstLetter::test_preserve_internal_capitalization PASSED [ 11%]
+tests/test_string_utils.py::TestCapitalizeFirstLetter::test_numbers_in_names PASSED [ 12%]
+tests/test_string_utils.py::TestCapitalizeFirstLetter::test_single_character PASSED [ 14%]
+tests/test_string_utils.py::TestCapitalizeFirstLetter::test_single_character_words PASSED [ 15%]
+tests/test_string_utils.py::TestCapitalizeFirstLetter::test_empty_string PASSED [ 17%]
+tests/test_string_utils.py::TestCapitalizeFirstLetter::test_only_underscore PASSED [ 19%]
+tests/test_string_utils.py::TestCapitalizeFirstLetter::test_long_snake_case PASSED [ 20%]
+tests/test_string_utils.py::TestFirstLetterToLowerCase::test_simple_uppercase_to_lowercase PASSED [ 22%]
+tests/test_string_utils.py::TestFirstLetterToLowerCase::test_pascal_case_to_camel_case PASSED [ 23%]
+tests/test_string_utils.py::TestFirstLetterToLowerCase::test_leading_underscore_removal PASSED [ 25%]
+tests/test_string_utils.py::TestFirstLetterToLowerCase::test_snake_case_conversion PASSED [ 26%]
+tests/test_string_utils.py::TestFirstLetterToLowerCase::test_preserve_internal_case PASSED [ 28%]
+tests/test_string_utils.py::TestFirstLetterToLowerCase::test_single_character PASSED [ 30%]
+tests/test_string_utils.py::TestFirstLetterToLowerCase::test_empty_string PASSED [ 31%]
+tests/test_string_utils.py::TestFirstLetterToLowerCase::test_only_underscore PASSED [ 33%]
+tests/test_string_utils.py::TestToCamelCase::test_snake_case_to_camel_case PASSED [ 34%]
+tests/test_string_utils.py::TestToCamelCase::test_kebab_case_to_camel_case PASSED [ 36%]
+tests/test_string_utils.py::TestToCamelCase::test_preserve_existing_camel_case PASSED [ 38%]
+tests/test_string_utils.py::TestToCamelCase::test_leading_underscore_with_lowercase PASSED [ 39%]
+tests/test_string_utils.py::TestToCamelCase::test_leading_underscore_with_uppercase PASSED [ 41%]
+tests/test_string_utils.py::TestToCamelCase::test_numbers_in_names PASSED [ 42%]
+tests/test_string_utils.py::TestToCamelCase::test_multiple_underscores PASSED [ 44%]
+tests/test_string_utils.py::TestToCamelCase::test_mixed_delimiters PASSED [ 46%]
+tests/test_string_utils.py::TestToCamelCase::test_long_snake_case PASSED [ 47%]
+tests/test_string_utils.py::TestToCamelCase::test_single_character PASSED [ 49%]
+tests/test_string_utils.py::TestToCamelCase::test_empty_string PASSED    [ 50%]
+tests/test_string_utils.py::TestToCamelCase::test_only_underscore PASSED [ 52%]
+tests/test_string_utils.py::TestToCamelCase::test_complex_camel_case_detection PASSED [ 53%]
+tests/test_string_utils.py::TestToCamelCase::test_uppercase_not_camel_case PASSED [ 55%]
+tests/test_string_utils.py::TestEdgeCases::test_round_trip_transformations PASSED [ 57%]
+tests/test_string_utils.py::TestEdgeCases::test_json_key_transformations PASSED [ 58%]
+tests/test_string_utils.py::TestEdgeCases::test_special_characters_stripped PASSED [ 60%]
+tests/test_type_utils.py::TestGetDartType::test_string_type PASSED       [ 61%]
+tests/test_type_utils.py::TestGetDartType::test_int_type PASSED          [ 63%]
+tests/test_type_utils.py::TestGetDartType::test_float_type PASSED        [ 65%]
+tests/test_type_utils.py::TestGetDartType::test_bool_type PASSED         [ 66%]
+tests/test_type_utils.py::TestGetDartType::test_list_type PASSED         [ 68%]
+tests/test_type_utils.py::TestGetDartType::test_dict_type PASSED         [ 69%]
+tests/test_type_utils.py::TestGetDartType::test_none_type PASSED         [ 71%]
+tests/test_type_utils.py::TestGetDartType::test_custom_object_type PASSED [ 73%]
+tests/test_type_utils.py::TestGetDartType::test_tuple_type PASSED        [ 74%]
+tests/test_type_utils.py::TestGetDartType::test_set_type PASSED          [ 76%]
+tests/test_type_utils.py::TestIsPrimitive::test_string_is_primitive PASSED [ 77%]
+tests/test_type_utils.py::TestIsPrimitive::test_int_is_primitive PASSED  [ 79%]
+tests/test_type_utils.py::TestIsPrimitive::test_float_is_primitive PASSED [ 80%]
+tests/test_type_utils.py::TestIsPrimitive::test_bool_is_primitive PASSED [ 82%]
+tests/test_type_utils.py::TestIsPrimitive::test_list_is_not_primitive PASSED [ 84%]
+tests/test_type_utils.py::TestIsPrimitive::test_dict_is_not_primitive PASSED [ 85%]
+tests/test_type_utils.py::TestIsPrimitive::test_none_is_not_primitive PASSED [ 87%]
+tests/test_type_utils.py::TestIsPrimitive::test_custom_object_is_not_primitive PASSED [ 88%]
+tests/test_type_utils.py::TestIsPrimitive::test_tuple_is_not_primitive PASSED [ 90%]
+tests/test_type_utils.py::TestIsPrimitive::test_set_is_not_primitive PASSED [ 92%]
+tests/test_type_utils.py::TestTypeUtilsIntegration::test_json_value_type_detection PASSED [ 93%]
+tests/test_type_utils.py::TestTypeUtilsIntegration::test_nested_json_structure PASSED [ 95%]
+tests/test_type_utils.py::TestTypeUtilsIntegration::test_type_determination_workflow PASSED [ 96%]
+tests/test_type_utils.py::TestTypeUtilsIntegration::test_empty_collections PASSED [ 98%]
+tests/test_type_utils.py::TestTypeUtilsIntegration::test_numeric_edge_cases PASSED [100%]
+
+================================ tests coverage ================================
+_______________ coverage: platform darwin, python 3.13.5-final-0 _______________
+
+Name                         Stmts   Miss  Cover   Missing
+----------------------------------------------------------
+src/__init__.py                  1      0   100%
+src/generators/__init__.py       0      0   100%
+src/tools/__init__.py            0      0   100%
+src/utils/__init__.py            0      0   100%
+src/utils/string_utils.py       60      6    90%   51, 99, 144, 154, 161, 173
+src/utils/type_utils.py         19      0   100%
+----------------------------------------------------------
+TOTAL                           80      6    92%
+============================== 63 passed in 0.16s ==============================

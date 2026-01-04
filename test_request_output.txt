@@ -1,0 +1,48 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.13.5, pytest-9.0.2, pluggy-1.6.0 -- /Users/alibakhtiyari/IdeaProjects/johnverter_plugin/mcp-server/venv/bin/python3.13
+cachedir: .pytest_cache
+rootdir: /Users/alibakhtiyari/IdeaProjects/johnverter_plugin/mcp-server
+configfile: pyproject.toml
+plugins: anyio-4.12.0, cov-7.0.0
+collecting ... collected 23 items
+
+tests/test_request_generator.py::TestReqDtoClassName::test_with_req_prefix_true PASSED [  4%]
+tests/test_request_generator.py::TestReqDtoClassName::test_with_req_prefix_false PASSED [  8%]
+tests/test_request_generator.py::TestGenerateRequestDtoClass::test_simple_body_params_only PASSED [ 13%]
+tests/test_request_generator.py::TestGenerateRequestDtoClass::test_query_params_only PASSED [ 17%]
+tests/test_request_generator.py::TestGenerateRequestDtoClass::test_path_params_only PASSED [ 21%]
+tests/test_request_generator.py::TestGenerateRequestDtoClass::test_all_three_param_types PASSED [ 26%]
+tests/test_request_generator.py::TestGenerateRequestDtoClass::test_nested_body_object PASSED [ 30%]
+tests/test_request_generator.py::TestGenerateRequestDtoClass::test_list_in_body PASSED [ 34%]
+tests/test_request_generator.py::TestGenerateRequestDtoClass::test_body_params_map_priority_over_json_map PASSED [ 39%]
+tests/test_request_generator.py::TestGenerateRequestDtoClass::test_configuration_flag_consider_final_false PASSED [ 43%]
+tests/test_request_generator.py::TestGenerateRequestDtoClass::test_configuration_flag_req_prefix_false PASSED [ 47%]
+tests/test_request_generator.py::TestGenerateRequestDtoClass::test_primitive_json_generates_wrapper PASSED [ 52%]
+tests/test_request_generator.py::TestGenerateRequestEntityClass::test_simple_entity_generation PASSED [ 56%]
+tests/test_request_generator.py::TestGenerateRequestEntityClass::test_nested_entity PASSED [ 60%]
+tests/test_request_generator.py::TestGenerateRequestEntityClass::test_entity_with_list PASSED [ 65%]
+tests/test_request_generator.py::TestGenerateRequestEntityClass::test_primitive_entity PASSED [ 69%]
+tests/test_request_generator.py::TestGenerateRequestMapperExtensions::test_simple_bidirectional_mapper PASSED [ 73%]
+tests/test_request_generator.py::TestGenerateRequestMapperExtensions::test_nested_object_bidirectional_mapping PASSED [ 78%]
+tests/test_request_generator.py::TestGenerateRequestMapperExtensions::test_list_field_bidirectional_mapping PASSED [ 82%]
+tests/test_request_generator.py::TestGenerateRequestMapperExtensions::test_primitive_bidirectional_mapper PASSED [ 86%]
+tests/test_request_generator.py::TestGenerateRequestMapperExtensions::test_mapper_with_req_prefix_false PASSED [ 91%]
+tests/test_request_generator.py::TestIntegration::test_complete_request_generation_pipeline PASSED [ 95%]
+tests/test_request_generator.py::TestIntegration::test_consistency_across_request_generators PASSED [100%]
+
+================================ tests coverage ================================
+_______________ coverage: platform darwin, python 3.13.5-final-0 _______________
+
+Name                                   Stmts   Miss  Cover   Missing
+--------------------------------------------------------------------
+src/__init__.py                            1      0   100%
+src/generators/__init__.py                 0      0   100%
+src/generators/request_generator.py      211      2    99%   252, 363
+src/generators/response_generator.py     187    187     0%   10-446
+src/tools/__init__.py                      0      0   100%
+src/utils/__init__.py                      0      0   100%
+src/utils/string_utils.py                 60     39    35%   36, 40, 43, 51, 53, 83-105, 137, 141, 144, 152-175
+src/utils/type_utils.py                   19      4    79%   50, 54-57
+--------------------------------------------------------------------
+TOTAL                                    478    232    51%
+============================== 23 passed in 0.13s ==============================
